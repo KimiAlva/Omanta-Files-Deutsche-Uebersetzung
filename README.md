@@ -6,14 +6,14 @@
 Deutsche Übersetzung für **Omanta**, einen Dateimanager für
 [Omarchy](https://omarchy.org) (Paketname `omanta`, Fenstertitel „Files“).
 
-Basierend auf **Omanta v0.1.33** (Quelltext:
+Basierend auf **Omanta v0.1.38** (Quelltext:
 [28allday/omanta](https://github.com/28allday/omanta)).
 
 ## Inhalt
 
 | Datei | Beschreibung |
 |---|---|
-| `omanta_de.ts` | Qt-Übersetzungsquelle (XML), 511 Strings, vollständig übersetzt |
+| `omanta_de.ts` | Qt-Übersetzungsquelle (XML), 396 Strings, vollständig übersetzt |
 | `omanta_de.qm` | Kompilierte Übersetzung für die Laufzeit |
 
 ## Voraussetzungen
