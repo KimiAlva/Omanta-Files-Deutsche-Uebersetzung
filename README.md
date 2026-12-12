@@ -13,7 +13,7 @@ Basierend auf **Omanta v0.1.38** (Quelltext:
 
 | Datei | Beschreibung |
 |---|---|
-| `omanta_de.ts` | Qt-Übersetzungsquelle (XML), 396 Strings, vollständig übersetzt |
+| `omanta_de.ts` | Qt-Übersetzungsquelle (XML), 401 Strings, vollständig übersetzt |
 | `omanta_de.qm` | Kompilierte Übersetzung für die Laufzeit |
 
 ## Voraussetzungen
